@@ -28,3 +28,7 @@ The goal was to use Excel to turn raw HR data into an interactive dashboard and 
 
 ## Project File
 `HR-Employee-Attrition.xlsx`
+
+## Dashboard Preview
+
+![HR Employee Attrition Dashboard](HR-Dashboard.png.png)
